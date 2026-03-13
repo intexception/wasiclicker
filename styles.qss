@@ -1,0 +1,236 @@
+/* wasiclicker - premium dark theme */
+
+/* ------------------------------------------------------------------ */
+/* global                                                             */
+/* ------------------------------------------------------------------ */
+QWidget {
+    background-color: #0c0c0e;
+    color: #d1d1d6;
+    font-family: "Inter", "Segoe UI", "Roboto", sans-serif;
+    font-size: 13px;
+    outline: none;
+}
+
+QMainWindow {
+    background-color: #0c0c0e;
+}
+
+/* ------------------------------------------------------------------ */
+/* labels                                                             */
+/* ------------------------------------------------------------------ */
+QLabel {
+    background: transparent;
+    color: #a1a1aa;
+}
+
+QLabel#versionLabel {
+    color: #3b82f6;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+QLabel#statusLabel {
+    color: #71717a;
+    font-size: 11px;
+    padding: 2px;
+}
+
+/* ------------------------------------------------------------------ */
+/* spin boxes                                                         */
+/* ------------------------------------------------------------------ */
+QDoubleSpinBox {
+    background-color: #161618;
+    border: 1px solid #27272a;
+    border-radius: 6px;
+    padding: 4px 8px;
+    color: #ffffff;
+    min-width: 90px;
+    min-height: 24px;
+    selection-background-color: #2563eb;
+}
+
+QDoubleSpinBox:focus {
+    border: 1px solid #3b82f6;
+}
+
+QDoubleSpinBox::up-button, QDoubleSpinBox::down-button {
+    width: 0px;
+    border: none;
+}
+
+/* ------------------------------------------------------------------ */
+/* combo boxes                                                        */
+/* ------------------------------------------------------------------ */
+QComboBox {
+    background-color: #161618;
+    border: 1px solid #27272a;
+    border-radius: 6px;
+    padding: 4px 10px;
+    color: #ffffff;
+    min-width: 90px;
+    min-height: 24px;
+}
+
+QComboBox:focus {
+    border: 1px solid #3b82f6;
+}
+
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: center right;
+    width: 20px;
+    border: none;
+}
+
+QComboBox::down-arrow {
+    image: none;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 5px solid #71717a;
+    margin-right: 6px;
+}
+
+/* fix for white bars: style the dropdown container and view */
+QComboBox QAbstractItemView {
+    background-color: #161618;
+    color: #ffffff;
+    selection-background-color: #2563eb;
+    border: 1px solid #27272a;
+    outline: none;
+    padding: 2px;
+}
+
+QComboBox QAbstractItemView::item {
+    min-height: 24px;
+    padding: 4px;
+    border-radius: 4px;
+}
+
+QComboBox QAbstractItemView::item:selected {
+    background-color: #2563eb;
+}
+
+/* qt internal combobox dropdown container */
+QComboBox QAbstractScrollArea {
+    background-color: #161618;
+    border: none;
+}
+
+/* ------------------------------------------------------------------ */
+/* push buttons                                                       */
+/* ------------------------------------------------------------------ */
+QPushButton {
+    background-color: #1c1c1f;
+    border: 1px solid #2d2d30;
+    border-radius: 6px;
+    padding: 5px 10px;
+    color: #e4e4e7;
+    font-weight: 500;
+}
+
+QPushButton:hover {
+    background-color: #252529;
+    border-color: #3f3f46;
+}
+
+QPushButton:pressed {
+    background-color: #161618;
+    border-color: #3b82f6;
+}
+
+QPushButton#applyButton {
+    background-color: #3b82f6;
+    border: 1px solid #3b82f6;
+    color: #ffffff;
+    font-weight: 600;
+    min-width: 120px;
+    padding: 8px 20px;
+}
+
+QPushButton#applyButton:hover {
+    background-color: #2563eb;
+}
+
+QPushButton#addButton, QPushButton#removeButton {
+    background-color: #1c1c1f;
+    padding: 4px 8px;
+    font-size: 12px;
+    min-width: 60px;
+}
+
+QPushButton#bindButton {
+    background-color: #161618;
+    border: 1px solid #27272a;
+    min-width: 90px;
+    min-height: 24px;
+    text-align: center;
+}
+
+QPushButton#bindButton:hover {
+    border-color: #3b82f6;
+}
+
+QPushButton#menuButton {
+    background-color: #1c1c1f;
+    min-width: 32px;
+    max-width: 32px;
+    min-height: 32px;
+    max-height: 32px;
+    border-radius: 16px;
+    font-size: 16px;
+    padding: 0px 0px 2px 0px; /* shift text up slightly for visual center on the symbol */
+    text-align: center;
+}
+
+/* ------------------------------------------------------------------ */
+/* tab widget                                                         */
+/* ------------------------------------------------------------------ */
+QTabWidget::pane {
+    border: none;
+    background-color: transparent;
+}
+
+QTabBar::tab {
+    background-color: transparent;
+    color: #71717a;
+    padding: 6px 16px;
+    margin-right: 2px;
+    font-weight: 500;
+}
+
+QTabBar::tab:selected {
+    color: #3b82f6;
+    border-bottom: 2px solid #3b82f6;
+}
+
+QTabBar::tab:hover:!selected {
+    color: #e4e4e7;
+    background-color: #161618;
+    border-radius: 4px;
+}
+
+/* ------------------------------------------------------------------ */
+/* check boxes                                                        */
+/* ------------------------------------------------------------------ */
+QCheckBox::indicator {
+    width: 32px;
+    height: 16px;
+    border-radius: 8px;
+    background-color: #1c1c1f;
+    border: 1px solid #2d2d30;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #3b82f6;
+    border-color: #60a5fa;
+}
+
+/* ------------------------------------------------------------------ */
+/* separator lines                                                    */
+/* ------------------------------------------------------------------ */
+QFrame#separator {
+    background-color: #1c1c1f;
+    max-height: 1px;
+    min-height: 1px;
+    margin: 2px 0px;
+}

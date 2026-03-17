@@ -50,4 +50,4 @@ Settings are stored in `~/.config/wasiclicker/profiles/`.
 
 ## License
 
-MIT
+The Unlicense
